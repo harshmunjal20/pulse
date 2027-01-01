@@ -123,4 +123,5 @@ See [`SECURITY.md`](SECURITY.md) before deploying a fork.
 
 ## License
 
-MIT
+This repository is based on [JustATalentedGuy/pulse](https://github.com/JustATalentedGuy/pulse).
+The original project is distributed under the [MIT License](LICENSE).
